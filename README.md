@@ -1,6 +1,7 @@
 # SmartTrack – Karar Takip ve Performans Analizi
 
 SmartTrack, işletmelerin aldığı kararları (fiyat değişikliği, stok, personel, pazarlama vb.) kayıt altına alıp bu kararların beklenen ve gerçekleşen finansal sonuçlarını karşılaştıran bir web uygulamasıdır. Amaç, yöneticilerin geçmiş kararlarından ölçülebilir şekilde öğrenmesini sağlamaktır.
+Proje dokümantasyonu: [SmartTrack Proje Raporu (PDF)](docs/SmartTrack-Documentation.pdf)
 
 ## Özellikler
 
